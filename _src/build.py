@@ -36,7 +36,7 @@ CFG = {
     "atualizado": "2026-12-10",
     # ID de medição do Google Analytics 4 (G-XXXXXXXXXX). Vazio = sem medição e sem aviso de cookies.
     "ga4": "",
-    "versao_assets": "20261210",
+    "versao_assets": "20261210-2",
 }
 
 MSG_PADRAO = "Olá, Matheus! Vi o site do Marketing das Locações e quero conversar sobre a minha locadora."
@@ -62,11 +62,7 @@ def url_abs(caminho):
     return CFG["site"] + caminho
 
 
-SIMBOLO = ('<svg class="simbolo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">'
-           '<g fill="currentColor"><rect x="10" y="10" width="8" height="38" rx="1.5"/>'
-           '<rect x="46" y="10" width="8" height="38" rx="1.5"/><rect x="6" y="48" width="16" height="5" rx="1.5"/>'
-           '<rect x="42" y="48" width="16" height="5" rx="1.5"/></g>'
-           '<path d="M14 14 32 38 50 14" fill="none" stroke="currentColor" stroke-width="6.5"/></svg>')
+SIMBOLO = ('<img class="selo" src="/assets/marca/selo-160.webp" width="160" height="160" alt="" decoding="async">')
 
 ICONE_WHATS = ('<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>')
 
@@ -223,7 +219,7 @@ def cabeca(p):
 <meta name="theme-color" content="#0b1628">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/assets/marca/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/marca/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/marca/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
