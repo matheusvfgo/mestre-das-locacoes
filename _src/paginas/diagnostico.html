@@ -1,0 +1,85 @@
+<!--
+{
+  "path": "/diagnostico/",
+  "title": "Diagnóstico grátis para locadora de equipamentos | Marketing das Locações",
+  "description": "Mande o que você aluga e em qual cidade. Eu respondo pelo WhatsApp com quantas pessoas procuram o seu equipamento na sua região e onde você está perdendo orçamento.",
+  "breadcrumb": [["Início", "/"], ["Diagnóstico grátis", "/diagnostico/"]]
+}
+-->
+<section class="hero hero--interna hero--form" aria-labelledby="titulo">
+  <div class="container diag">
+    <div class="diag-texto">
+      <!--TRILHA-->
+      <p class="sobretitulo">Sem compromisso</p>
+      <h1 id="titulo">Diagnóstico grátis da sua locadora</h1>
+      <p class="hero-apoio">Você me diz o que aluga e em qual cidade. Eu te mando pelo WhatsApp:</p>
+      <ul class="lista-check">
+        <li>quantas pessoas pesquisaram no Google, na sua cidade, o que você aluga;</li>
+        <li>para quem essas buscas estão indo hoje;</li>
+        <li>se você já anuncia: para onde o dinheiro está indo.</li>
+      </ul>
+      <p class="nota">Prefere falar direto? <a href="{{WA}}" data-evento="whatsapp_click" rel="noopener" target="_blank">Chame no WhatsApp {{WA_EXIBICAO}}</a>.</p>
+    </div>
+
+    <form class="form" id="form-diagnostico" novalidate data-whatsapp="{{WHATSAPP_NUMERO}}">
+      <p class="form-titulo">Leva 1 minuto</p>
+      <div class="campo">
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" name="nome" autocomplete="name" required>
+      </div>
+      <div class="campo">
+        <label for="f-locadora">Nome da locadora</label>
+        <input id="f-locadora" name="locadora" autocomplete="organization" required>
+      </div>
+      <div class="campo">
+        <label for="f-cidade">Cidade onde você entrega</label>
+        <input id="f-cidade" name="cidade" autocomplete="address-level2" required>
+      </div>
+      <fieldset class="campo">
+        <legend>O que você aluga</legend>
+        <div class="opcoes">
+          <label><input type="checkbox" name="equipamentos" value="andaime"> Andaime</label>
+          <label><input type="checkbox" name="equipamentos" value="betoneira"> Betoneira</label>
+          <label><input type="checkbox" name="equipamentos" value="compactador"> Compactador</label>
+          <label><input type="checkbox" name="equipamentos" value="gerador"> Gerador</label>
+          <label><input type="checkbox" name="equipamentos" value="martelete e rompedor"> Martelete e rompedor</label>
+          <label><input type="checkbox" name="equipamentos" value="máquina pesada"> Máquina pesada</label>
+          <label><input type="checkbox" name="equipamentos" value="outros"> Outros</label>
+        </div>
+      </fieldset>
+      <fieldset class="campo">
+        <legend>Já anuncia no Google?</legend>
+        <div class="opcoes opcoes--linha">
+          <label><input type="radio" name="anuncia" value="sim"> Sim</label>
+          <label><input type="radio" name="anuncia" value="não"> Não</label>
+          <label><input type="radio" name="anuncia" value="já anunciei e parei"> Já anunciei e parei</label>
+        </div>
+      </fieldset>
+      <div class="campo">
+        <label for="f-site">Site ou Instagram <span class="opcional">(opcional)</span></label>
+        <input id="f-site" name="site" inputmode="url" autocomplete="url">
+      </div>
+      <div class="campo">
+        <label for="f-obs">Quer contar mais alguma coisa? <span class="opcional">(opcional)</span></label>
+        <textarea id="f-obs" name="obs" rows="3"></textarea>
+      </div>
+      <button class="botao botao--largo" type="submit">{{ICONE_WHATS}}Enviar pelo WhatsApp</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <p class="form-nota">Ao enviar, o WhatsApp abre com a mensagem pronta. O site não guarda os seus dados. <a href="/privacidade.html">Privacidade</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section class="secao secao--papel" aria-labelledby="depois">
+  <div class="container">
+    <div class="cabecalho-secao">
+      <p class="sobretitulo">Depois que você envia</p>
+      <h2 id="depois">O que acontece</h2>
+    </div>
+    <ol class="passos">
+      <li><h3>Eu puxo os números</h3><p>Volume de busca do que você aluga, na sua cidade, direto do Planejador de palavras-chave do Google.</p></li>
+      <li><h3>Vejo quem aparece</h3><p>Quem está anunciando e quem aparece no mapa quando alguém procura o seu equipamento.</p></li>
+      <li><h3>Te mando pelo WhatsApp</h3><p>O que encontrei e por onde eu começaria. Se fizer sentido, a gente conversa. Se não, você fica com os números.</p></li>
+    </ol>
+  </div>
+</section>

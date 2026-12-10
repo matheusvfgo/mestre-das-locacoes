@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mestredaslocacoes.com.br/sitemap.xml
