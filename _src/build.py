@@ -35,7 +35,7 @@ CFG = {
     "uf": "BA",
     "atualizado": "2026-12-10",
     # ID de medição do Google Analytics 4 (G-XXXXXXXXXX). Vazio = sem medição e sem aviso de cookies.
-    "ga4": "",
+    "ga4": "G-DP2BHEC2DM",
     "versao_assets": "20261210-2",
 }
 
